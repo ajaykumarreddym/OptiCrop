@@ -8,7 +8,5 @@ venv/
 .env
 .venv
 *.pkl
-!model.pkl
-!models/model.pkl
 .ipynb_checkpoints/
 .DS_Store

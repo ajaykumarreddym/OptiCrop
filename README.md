@@ -102,8 +102,12 @@ The project requires the `crop.csv` dataset. It should be located in the root of
 - Cloud deployment (Heroku, AWS, or GCP).
 - Disease prediction and fertilizer recommendation modules.
 
-## Contributors
-- Ajay Reddy (Author)
+## Team Members
+- Dandupasam Sneha Sri (member)
+- KOMME ADISHESHU (member)
+- Madireddy Poojitha Reddy (teamLead)
+- Sai Santhoshi Vemula (member)
+- Bn Nivashini (member)
 
 ## License
 MIT License
